@@ -1,0 +1,51 @@
+[
+  {
+    "order_id": "ORD123",
+    "item": "Headphones",
+    "order_date": "2026-04-15",
+    "amount": 1999,
+    "return_window": 5
+  },
+  {
+    "order_id": "ORD124",
+    "item": "Shoes",
+    "order_date": "2026-04-01",
+    "amount": 2999,
+    "return_window": 15
+  },
+  {
+    "order_id": "ORD125",
+    "item": "Smartphone",
+    "order_date": "2026-04-20",
+    "amount": 24999,
+    "return_window": 10
+  },
+  {
+    "order_id": "ORD126",
+    "item": "Watch",
+    "order_date": "2026-04-23",
+    "amount": 1499,
+    "return_window": 7
+  },
+  {
+    "order_id": "ORD128",
+    "item": "Jacket",
+    "order_date": "2026-04-15",
+    "amount": 7999,
+    "return_window": 15
+  },
+  {
+    "order_id": "ORD129",
+    "item": "Smartphone",
+    "order_date": "2026-04-22",
+    "amount": 18999,
+    "return_window": 10
+  },
+  {
+    "order_id": "ORD130",
+    "item": "Cooler",
+    "order_date": "2026-04-15",
+    "amount": 14500,
+    "return_window": 7
+  }
+]
